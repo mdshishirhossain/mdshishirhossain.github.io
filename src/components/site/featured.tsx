@@ -12,14 +12,24 @@ export function Featured() {
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Featured work</p>
           <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
             <h2 className="max-w-2xl text-balance text-3xl font-semibold tracking-tight sm:text-5xl">{featured.name}</h2>
-            <a
-              href={featured.url}
-              target="_blank"
-              rel="noopener"
-              className="group inline-flex items-center gap-1.5 rounded-full border border-border/70 px-4 py-2 text-sm transition hover:bg-muted"
-            >
-              Visit the live site <ArrowUpRight className="size-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </a>
+            <div className="flex flex-wrap gap-2">
+              <a
+                href={featured.caseStudy}
+                target="_blank"
+                rel="noopener"
+                className="group inline-flex items-center gap-1.5 rounded-full border border-border/70 px-4 py-2 text-sm text-muted-foreground transition hover:bg-muted hover:text-foreground"
+              >
+                Case study <ArrowUpRight className="size-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
+              <a
+                href={featured.url}
+                target="_blank"
+                rel="noopener"
+                className="group inline-flex items-center gap-1.5 rounded-full border border-border/70 px-4 py-2 text-sm transition hover:bg-muted"
+              >
+                Visit the live site <ArrowUpRight className="size-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
+            </div>
           </div>
           <p className="mt-4 max-w-3xl text-pretty text-lg leading-relaxed text-muted-foreground">{featured.summary}</p>
         </Reveal>

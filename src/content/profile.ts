@@ -7,13 +7,14 @@
  */
 export const profile = {
   name: "Md. Shishir Hossain",
-  // TODO(owner): confirm this title.
-  role: "Full-stack web developer",
+  // Taken from the owner's GitHub profile README (mdshishirhossain/mdshishirhossain).
+  role: "Software developer for web and mobile",
   intro:
-    "I design and build web platforms end to end: the data model, the admin tools staff use every day, and the interface the public sees.",
+    "I build software around practical problems: a university's public website and the panel its staff run, live tracking for campus buses, and a fieldwork tool for a research study.",
+  education: "BSc in Computer Science and Engineering, NPI University of Bangladesh (2026)",
   location: null as string | null,
-  email: null as string | null,
-  linkedin: null as string | null,
+  email: "mdshishirhossain3@gmail.com" as string | null,
+  linkedin: "https://www.linkedin.com/in/md-shishir-hossain-8a7260196/" as string | null,
   github: {
     main: "mdshishirhossain",
     secondary: "mdshishirhossain05",
@@ -31,7 +32,8 @@ export const featured = {
   launched: "December 2026",
   summary:
     "A complete redesign and rebuild of the university's public website, together with the admin panel its own staff use to keep every page, person and notice up to date.",
-  role: "Design and development",
+  role: "Website developer · June 2026 to present",
+  caseStudy: "https://github.com/mdshishirhossain/mdshishirhossain/blob/main/projects/npiub-website.md",
   images: {
     desktop: "/projects/npiub-home.webp",
     detail: "/projects/npiub-department.webp",
@@ -63,10 +65,49 @@ export const featured = {
   stack: ["Laravel 12", "Filament 4", "PHP 8", "Vue 3", "TypeScript", "Tailwind CSS 4", "Vite", "MySQL", "Pest", "GitHub Actions"],
 };
 
-/** Grouped by what they are for; each one is used in work shown on this site. */
+export type CaseStudy = {
+  name: string;
+  kind: string;
+  year: string;
+  summary: string;
+  role: string;
+  /** Plainly stated, so nobody mistakes a write-up for a live demo. */
+  status: string;
+  stack: string[];
+  url: string;
+};
+
+/** Written up in full in the owner's profile repository; summaries follow those write-ups. */
+export const caseStudies: CaseStudy[] = [
+  {
+    name: "UniBus Live",
+    kind: "Real-time university transport platform",
+    year: "2026",
+    summary:
+      "Passengers see which bus is on which trip and when it should reach their stop. Drivers run trips from a phone, administrators manage routes, stops and schedules, and every position records which feed it came from.",
+    role: "Web, API and mobile workflows on a final-year team project",
+    status: "Pilot-tested and shown at the university fair. The hosted backend is offline, so there is no live demo.",
+    stack: ["Next.js", "React Native", "Node.js", "Express", "PostgreSQL", "Prisma", "Redis", "Socket.IO"],
+    url: "https://github.com/mdshishirhossain/mdshishirhossain/blob/main/projects/unibus-live.md",
+  },
+  {
+    name: "Nirapod",
+    kind: "Research survey and fieldwork platform",
+    year: "2026",
+    summary:
+      "A Bangla-first questionnaire for a university study, with explicit consent, progress that survives a lost connection, supervisor review, and research exports whose columns and codebook come from one definition.",
+    role: "Questionnaire, offline recovery, supervisor tools and exports",
+    status: "In use for research fieldwork. Participant data is private, so it is not a public demo.",
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+    url: "https://github.com/mdshishirhossain/mdshishirhossain/blob/main/projects/nirapod-survey.md",
+  },
+];
+
+/** Grouped by what they are for; each one is used in at least one project on this site, not all in every one. */
 export const stack = [
-  { group: "Backend", items: ["PHP", "Laravel", "Filament", "MySQL", "Livewire"] },
-  { group: "Frontend", items: ["TypeScript", "Vue 3", "React", "Next.js", "Tailwind CSS"] },
+  { group: "Backend", items: ["PHP", "Laravel", "Filament", "Node.js", "Express", "MySQL", "PostgreSQL", "Prisma"] },
+  { group: "Frontend", items: ["TypeScript", "React", "Next.js", "Vue 3", "React Native", "Tailwind CSS"] },
+  { group: "Real-time", items: ["Socket.IO", "Redis"] },
   { group: "Quality", items: ["Pest", "Larastan", "Pint", "Playwright"] },
   { group: "Delivery", items: ["GitHub Actions", "Vite", "Linux hosting", "GitHub Pages"] },
 ];
