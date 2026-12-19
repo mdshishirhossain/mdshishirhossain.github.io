@@ -1,3 +1,4 @@
+import { AiLab } from "@/components/site/ai-lab";
 import { Header } from "@/components/site/header";
 import { Hero } from "@/components/site/hero";
 import { Featured } from "@/components/site/featured";
@@ -16,6 +17,7 @@ export default async function Home() {
       <main>
         <Hero />
         <Featured />
+        <AiLab />
         <CaseStudies />
         <Stack />
         <Projects repos={repos} />
