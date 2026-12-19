@@ -8,9 +8,9 @@
 export const profile = {
   name: "Md. Shishir Hossain",
   // Taken from the owner's GitHub profile README (mdshishirhossain/mdshishirhossain).
-  role: "Software developer for web and mobile",
+  role: "Web, mobile & applied AI developer",
   intro:
-    "I build software around practical problems: a university's public website and the panel its staff run, live tracking for campus buses, and a fieldwork tool for a research study.",
+    "I build software around practical problems: a university's public website and the panel its staff run, live tracking for campus buses, and a fieldwork tool for a research study. My AI lab explores route planning, support automation and document retrieval.",
   education: "BSc in Computer Science and Engineering, NPI University of Bangladesh (2026)",
   location: null as string | null,
   email: "mdshishirhossain3@gmail.com" as string | null,

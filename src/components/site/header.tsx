@@ -7,6 +7,7 @@ import { GitHubIcon } from "./icons";
 
 const links = [
   { href: "#work", label: "Work" },
+  { href: "#ai", label: "AI Lab" },
   { href: "#stack", label: "Stack" },
   { href: "#projects", label: "Projects" },
   { href: "#contact", label: "Contact" },
@@ -35,6 +36,7 @@ export function Header({ hasProjects = true }: { hasProjects?: boolean }) {
           ))}
         </nav>
         <div className="flex items-center gap-2">
+          <a href="#ai" className="px-2 py-2 text-sm font-medium md:hidden">AI Lab</a>
           <a
             href={`https://github.com/${profile.github.main}`}
             target="_blank"
